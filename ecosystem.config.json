@@ -1,0 +1,9 @@
+{
+  "apps": [{
+    "name": "gunicorn_app",
+    "script": "./run-flask.sh",
+    "interpreter": "/bin/bash",
+    "exec_mode": "fork"
+  }]
+}
+
